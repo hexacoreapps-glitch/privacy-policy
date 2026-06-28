@@ -1,0 +1,308 @@
+<!-- 
+  Theme Name: Premium Cyber Dark Policy Theme (Gemini AI Updated)
+  Developer: HexaCore Apps
+  App Name: Tasbeeh Counter
+-->
+<style>
+    :root {
+        --bg-dark: #090d16;
+        --card-dark: #111827;
+        --primary-glow: #38bdf8;
+        --accent-glow: #0ea5e9;
+        --text-main: #f3f4f6;
+        --text-muted: #9ca3af;
+        --border-color: #1f2937;
+    }
+
+    @keyframes cyberFadeIn {
+        from { opacity: 0; transform: translateY(40px) scale(0.98); }
+        to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes bgPulse {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    /* Post Container Styling */
+    .post-policy-body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: var(--bg-dark);
+        color: var(--text-main);
+        line-height: 1.8;
+        padding: 40px 20px;
+        margin: -10px; /* Blogger content spacing layout override */
+        background-image: radial-gradient(circle at top right, rgba(14, 165, 233, 0.08), transparent 40%),
+                          radial-gradient(circle at bottom left, rgba(56, 189, 248, 0.05), transparent 50%);
+    }
+
+    .policy-container {
+        max-width: 860px;
+        margin: 0 auto;
+        background: var(--card-dark);
+        padding: 60px;
+        border-radius: 28px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        border: 1px solid var(--border-color);
+        animation: cyberFadeIn 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+        position: relative;
+        overflow: hidden;
+        text-align: left;
+    }
+
+    .policy-container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--accent-glow), var(--primary-glow), var(--accent-glow));
+        background-size: 200% auto;
+        animation: bgPulse 4s linear infinite;
+    }
+
+    .header-section {
+        display: block;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        padding-bottom: 35px;
+        margin-bottom: 45px;
+    }
+
+    .policy-container h1 {
+        color: #ffffff !important;
+        font-size: 2.8rem !important;
+        font-weight: 700 !important;
+        letter-spacing: -1px !important;
+        margin: 0 0 10px 0 !important;
+        padding: 0 !important;
+        line-height: 1.2 !important;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .last-updated {
+        display: block;
+        font-size: 0.9rem;
+        color: var(--primary-glow);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin: 0;
+        padding: 0;
+        line-height: 1;
+    }
+
+    .policy-container h2 {
+        color: #ffffff !important;
+        font-size: 1.5rem !important;
+        font-weight: 600 !important;
+        margin-top: 45px !important;
+        margin-bottom: 20px !important;
+        display: inline-block !important;
+        position: relative !important;
+    }
+
+    .policy-container h2::after {
+        content: '';
+        display: block;
+        width: 40px;
+        height: 3px;
+        background: var(--primary-glow);
+        border-radius: 2px;
+        margin-top: 8px;
+        transition: width 0.3s ease;
+    }
+
+    .policy-container:hover h2::after {
+        width: 100%;
+    }
+
+    .policy-container p {
+        margin-bottom: 24px !important;
+        font-size: 1.08rem !important;
+        color: var(--text-muted) !important;
+    }
+
+    .policy-container strong {
+        color: #ffffff !important;
+        font-weight: 600 !important;
+    }
+
+    .policy-container ul {
+        list-style-type: none !important;
+        margin-bottom: 30px !important;
+        padding: 0 !important;
+    }
+
+    .policy-container ul li {
+        position: relative !important;
+        background: rgba(255, 255, 255, 0.02) !important;
+        border: 1px solid rgba(255, 255, 255, 0.04) !important;
+        padding: 15px 20px 15px 45px !important;
+        margin-bottom: 14px !important;
+        border-radius: 12px !important;
+        font-size: 1.05rem !important;
+        color: var(--text-muted) !important;
+        transition: all 0.3s ease !important;
+    }
+
+    .policy-container ul li:hover {
+        background: rgba(56, 189, 248, 0.04) !important;
+        border-color: rgba(56, 189, 248, 0.2) !important;
+        transform: translateX(6px) !important;
+        color: #ffffff !important;
+    }
+
+    .policy-container ul li::before {
+        content: "" !important;
+        position: absolute !important;
+        left: 20px !important;
+        top: 24px !important;
+        width: 8px !important;
+        height: 8px !important;
+        background-color: var(--primary-glow) !important;
+        border-radius: 50% !important;
+        box-shadow: 0 0 8px var(--primary-glow) !important;
+    }
+
+    .policy-container blockquote {
+        background: rgba(14, 165, 233, 0.03) !important;
+        border-left: 4px solid var(--accent-glow) !important;
+        padding: 22px 28px !important;
+        margin: 35px 0 !important;
+        border-radius: 4px 16px 16px 4px !important;
+        font-style: italic !important;
+        color: var(--text-main) !important;
+        border-top: 1px solid rgba(14, 165, 233, 0.1) !important;
+        border-right: 1px solid rgba(14, 165, 233, 0.1) !important;
+        border-bottom: 1px solid rgba(14, 165, 233, 0.1) !important;
+    }
+
+    .policy-container a {
+        color: var(--primary-glow) !important;
+        text-decoration: none !important;
+        font-weight: 500 !important;
+        transition: color 0.2s ease !important;
+    }
+
+    .policy-container a:hover {
+        color: #ffffff !important;
+        text-shadow: 0 0 8px var(--primary-glow);
+    }
+
+    .footer-box {
+        background: rgba(255, 255, 255, 0.01) !important;
+        border: 1px dashed var(--border-color) !important;
+        padding: 35px !important;
+        border-radius: 20px !important;
+        margin-top: 50px !important;
+        position: relative !important;
+    }
+
+    .footer-box::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 10%;
+        height: 80%;
+        width: 3px;
+        background: var(--primary-glow);
+    }
+
+    .footer-box p {
+        margin-bottom: 12px !important;
+        font-size: 1rem !important;
+        color: var(--text-muted) !important;
+    }
+
+    .footer-box p:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    @media (max-width: 640px) {
+        .post-policy-body { padding: 20px 10px; }
+        .policy-container { padding: 40px 24px; border-radius: 20px; }
+        .policy-container h1 { font-size: 2.1rem !important; }
+    }
+</style>
+
+<link href='https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap' rel='stylesheet'/>
+
+<div class="post-policy-body">
+    <div class="policy-container">
+        
+        <div class="header-section">
+            <h1>Privacy Policy</h1>
+            <div class="last-updated">Last Updated: June 28, 2026</div>
+        </div>
+
+        <p>Welcome to the Privacy Policy page of <strong>Tasbeeh Counter</strong>. Your privacy is of paramount importance to us. This Privacy Policy document outlines the types of personal information that is received and collected by the app and how it is used.</p>
+        
+        <p>By downloading and using <strong>Tasbeeh Counter</strong>, you agree to the collection and use of information in accordance with this policy.</p>
+
+        <h2>1. Information We Collect</h2>
+        <p>We believe in transparency. In order to provide a seamless, optimized, and personalized user experience, our application collects certain user data. This includes:</p>
+        <ul>
+            <li><strong>Personal Data:</strong> Information that you voluntarily provide to us (such as email addresses if you contact support).</li>
+            <li><strong>Usage Data:</strong> Automatically collected information regarding how the app is accessed and used (e.g., device type, operating system version, app usage statistics, and counter logs).</li>
+            <li><strong>Device Identifiers:</strong> Unique device IDs and analytics data to track app performance, crashes, and stability.</li>
+        </ul>
+
+        <h2>2. How We Use Your Data</h2>
+        <p>The data collected by <strong>Tasbeeh Counter</strong> is used for specific, legitimate business purposes, including:</p>
+        <ul>
+            <li>To ensure your tasbeeh counts, history, and settings are saved and maintained properly.</li>
+            <li>To analyze crash reports and usage trends to optimize the app in future updates.</li>
+            <li>To respond to your customer support inquiries, feedback, or technical issues.</li>
+            <li>To monitor for fraudulent activity or security vulnerabilities.</li>
+        </ul>
+
+        <h2>2a. Artificial Intelligence (Gemini AI) Integration</h2>
+        <p>Our application integrates Google's <strong>Gemini AI API</strong> to provide advanced customization features, allowing users to design custom themes and generate personalized backgrounds dynamically within the Tasbeeh Counter. To deliver this functionality:</p>
+        <ul>
+            <li><strong>User-Generated Prompts:</strong> Any text input or creative prompt you provide to customize or design your counter theme is transmitted and processed via Google's Gemini AI services.</li>
+            <li><strong>Data Handling:</strong> We do not collect, store, or log your personal AI prompts or custom themes on our personal servers. This data is handled dynamically in real-time to render your interface.</li>
+            <li><strong>Third-Party Compliance:</strong> Since this core component is powered directly by Google's AI models, your interaction with the AI feature is also subject to the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>3. Legal Compliance &amp; Data Privacy Rights</h2>
+        <p>We strictly adhere to international data compliance standards to protect our global users. Depending on your location, you hold specific legal rights regarding your personal data:</p>
+        <ul>
+            <li><strong>GDPR Compliance (EEA Users):</strong> If you are located in the European Economic Area, you have the right to request access to, correction of, or erasure of your personal data collected by this app.</li>
+            <li><strong>CCPA Compliance (California Users):</strong> Under the California Consumer Privacy Act, residents have the right to know what data is collected, request its deletion, and opt-out of any potential data selling (Please note: We do NOT sell your personal data).</li>
+            <li><strong>Google Play Developer Policy:</strong> This app fully complies with the Google Play Console User Data Policy, ensuring precise disclosure of personal or sensitive data access.</li>
+        </ul>
+
+        <h2>4. Data Protection &amp; Security</h2>
+        <p>We value your trust in providing us your information. <strong>HexaCore Apps</strong> utilizes industry-standard security measures and protocols to protect your data from unauthorized access, alteration, disclosure, or destruction.</p>
+        
+        <blockquote>
+            <strong>Security Notice:</strong> While we strive to use commercially acceptable means to protect your personal data, remember that no method of transmission over the internet, or method of electronic storage, is 100% secure.
+        </blockquote>
+
+        <h2>5. Third-Party Services</h2>
+        <p>Our app may utilize third-party integrations (such as Google Play Services, Firebase Analytics, or AdMob) to enhance functionality and display relevant advertisements. These third-party services have their own privacy policies addressing how they handle data:</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Play Services Privacy Policy</a></li>
+            <li><a href="https://firebase.google.com/policies/analytics" rel="noopener" target="_blank">Google Analytics for Firebase</a></li>
+            <li><a href="https://support.google.com/admob/answer/6128543" rel="noopener" target="_blank">AdMob Privacy Policy</a></li>
+        </ul>
+
+        <h2>6. Children’s Privacy</h2>
+        <p>Our services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.</p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top.</p>
+
+        <h2>8. Contact Us &amp; Support Response Time</h2>
+        <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy, please do not hesitate to reach out to us. Please note that while we actively monitor support requests, it may take approximately <strong>20 to 30 business days</strong> for our team to investigate and provide a comprehensive response to your email inquiry.</p>
+        
+        <div class="footer-box">
+            <p><strong>Developer:</strong> HexaCore Apps</p>
+            <p><strong>App Name:</strong> Tasbeeh Counter</p>
+            <p><strong>Email Support:</strong> <a href="mailto:HexaCoreApps@gmail.com">HexaCoreApps@gmail.com</a></p>
+        </div>
+
+    </div>
+</div>
